@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Assignment 2</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        text-decoration: none;
+        list-style: none;
+        color: black;
+        font-family: "Poppins", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      /* navigation bar */
+
+      header {
+        background-color: #ffffff;
+      }
+      main {
+        background-color: rgb(252, 250, 250);
+      }
+
+      .username{
+        color: #21b1ff;
+        background: #e8f7ff;
+        padding:1rem .8rem;
+        border-radius: .8rem;
+        transition: all 0.3s ease;
+      }
+
+      .username:hover{
+        background: #e3f3fc;
+      }
+
+      #navigation_bar {
+        max-width: 80%;
+        margin: 00.5rem auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: .2rem 0;
+      }
+
+      #navigation_bar > ul {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        font-weight: 500;
+      }
+
+      /* Hero */
+
+      #hero {
+        display: flex;
+        max-width: 75%;
+        margin:0 auto;
+        padding: 10em 0;
+      }
+
+      .left {
+        flex: 1;
+        /* display: flex;
+        flex-direction: column; */
+        /* background-color: aquamarine; */
+      }
+      .left h2 {
+        font-size: 3rem;
+        color: #4a5a66;
+        margin-bottom: 0.4em;
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      .left p {
+        color: #a0a6b0;
+        font-weight: 200;
+        margin-bottom: 2.8rem;
+        font-size: 1.6rem;
+        font-family: "Poppins", sans-serif;
+        font-weight: 200;
+        font-style: normal;
+      }
+      .left h2:nth-child(3) {
+        color: #05a8ff;
+      }
+      .left .btn {
+        background-color: #24afff;
+        padding: 1.4rem 3rem;
+        border: none;
+        border-radius: 1.2rem;
+        color: #ffff;
+        transition: all 0.3s ease;
+      }
+      .left .btn:hover{
+        background-color: #1f96db;
+        cursor: pointer;
+      }
+
+      .right {
+        /* background-color: rgb(209, 132, 132); */
+        flex: 1;
+      }
+      .right img {
+        max-width: 100%;
+        height: auto;
+        display: inline-block;
+        margin-left: 6em;
+      }
+
+    
+
+      @media (max-width: 768px) {
+        #hero {
+          flex-direction: column-reverse;
+          text-align: center;
+          padding: 2em;
+        }
+
+        .left,
+        .right {
+          width: 100%;
+        }
+
+        .right img {
+          margin-top: 2rem;
+          margin-left: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <header>
+      <nav id="navigation_bar">
+        <h1 class="logo">Logo</h1>
+        <ul class="nav_menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+        <a class="username" href="#">Username</a>
+      </nav>
+    </header>
+
+    <!-- main -->
+
+    <main>
+      <section id="hero">
+        <div class="left">
+          <h2>Revitalize Your</h2>
+          <h2>Clothes with Expert</h2>
+          <h2>Laundry Services!</h2>
+          <p>
+            From Premium dry cleaning to swift wash and fold,we deliver care and
+            convenience. Schedule a pickup and rediscover the freshness of your
+            clothes today!
+          </p>
+          <button class="btn">Book a service today!</button>
+        </div>
+        <div class="right">
+          <img
+            class="responsive-img"
+            src="\./girl-near-washing-machine-funny-people-illustration-concept-template-website-web-landing-page-banner-presentation-social-296184091-removebg-preview.png"
+            alt="image of a washing machine"
+          />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
